@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clima</title>
+</head>
+<body>
+  <main class="app">
+    <header class="barra">
+      <form id="buscador" class="buscador" autocomplete="off">
+        <input id="busqueda" type="search" placeholder="Buscar ciudad..." aria-label="Buscar ciudad" />
+        <ul id="sugerencias" class="sugerencias" hidden></ul>
+      </form>
+      <button id="ubicacion" class="boton-icono" title="Usar mi ubicación" aria-label="Usar mi ubicación">📍</button>
+    </header>
+
+    <p id="estado" class="estado">Cargando...</p>
+
+    <section id="contenido" hidden>
+      <div class="actual">
+        <div>
+          <h1 id="ciudad"></h1>
+          <p id="fecha" class="tenue"></p>
+        </div>
+        <div class="actual-principal">
+          <span id="icono-actual" class="icono-grande"></span>
+          <span id="temp-actual" class="temp-grande"></span>
+        </div>
+        <p id="descripcion" class="descripcion"></p>
+        <div class="detalles">
+          <div><span class="tenue">Sensación</span><strong id="sensacion"></strong></div>
+          <div><span class="tenue">Humedad</span><strong id="humedad"></strong></div>
+          <div><span class="tenue">Viento</span><strong id="viento"></strong></div>
+          <div><span class="tenue">Lluvia hoy</span><strong id="lluvia"></strong></div>
+        </div>
+      </div>
+
+      <h2>Próximas 24 horas</h2>
+      <div id="horas" class="horas"></div>
+
+      <h2>Próximos 7 días</h2>
+      <ul id="dias" class="dias"></ul>
+    </section>
+
+    <footer class="tenue pie">Datos de <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a></footer>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
